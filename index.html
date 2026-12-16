@@ -6,16 +6,45 @@
   <title>NEET Heaven</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    body {
+    #twitch-embed{
+        box-shadow: 
+            5px 5px 0 0 #289fed,
+            10px 10px 0 0 #5fb8ff,
+            15px 15px 0 0 #a1d8ff,
+            20px 20px 0 0 #cae6ff,
+            25px 25px 0 0 #e1eeff;
+    }
+    #logo {
+        width: auto;
+        height: 50px;
+    }
+    .top-header {
+        display: flex;
+        justify-content: center; /* Centers horizontally */
+        align-items: center;     /* Centers vertically within the header */
+        padding: 20px 0;         /* Adds breathing room at the top and bottom */
+    }
+
+    #logo {
+        max-width: 150px;        /* Adjust to your preferred logo width */
+        height: auto;            /* Keeps the logo proportions intact */
+        display: block;          /* Removes tiny extra space below the image */
+    }
+    #twitch-embed-parent {
         display: flex;
         justify-content: center; /* Centers horizontally */
         align-items: center;     /* Centers vertically */
-        height: 100vh;           /* Parent needs a defined height for vertical centering */
+        vheight: 100vh;            /* Full viewport height */      
     }
   </style>
 </head>
 <body>
-  <div id="twitch-embed"></div>
+    <header class="top-header">
+        <img src="/neet-heaven-logo.png" id="logo"/>
+    </header>
+    <div id="twitch-embed-parent">
+        <div id="twitch-embed"></div>
+    </div>
 
     <!-- Load the Twitch embed JavaScript file -->
     <script src="https://embed.twitch.tv/embed/v1.js"></script>
